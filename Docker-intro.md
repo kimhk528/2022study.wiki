@@ -36,5 +36,8 @@
    - 컨테이너생성 : docker creat --name 컨테이너명 이미지명
    - 컨테이너실행 : docker start 컨테이너명
    - 컨테이너상태 : docker ps
+   - 컨테이너다운생성실행 : docker run 이미지명
+   - 컨테이너중지 : docker stop 컨테이너명
+   - 컨테이너삭제 : docker rm
 
 
