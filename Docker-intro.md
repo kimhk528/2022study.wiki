@@ -18,8 +18,11 @@
    *  `ENTRYPOINT` : 컨테이너 shell명령 실행
    *  `COPY *.jpg /img/` : 모든 jpg파일 img디렉토리로 복사
 
-   (exec) docker build -t ubunssh/volumn:0.5
+   (exec) docker build -t ubunssh/volumn:0.5 .
+   (exec) docker login
+   (exec) docker push ubunssh/volumn:0.5
 
-
-   
+### Docker Registry
+   - hub.docker.com
+   - private registry => registry 컨테이너 구동
 
