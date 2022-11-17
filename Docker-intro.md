@@ -7,5 +7,17 @@
 ### Container vs Container Image
    - 한개의 컨테이너는 독립적인 하나의 Application이다.
    - 컨테이너 이미지( base image Layer + Source image Layer + ... )는 file형태이고 컨테이너는 실행중인 Process이다.
+
+### DockerFile
+   - Container build = Create Container Image
+   - top down 실행
+
+   *  `FROM ubuntu` : ubuntu로 부터 이미지 생성
+   *  `RUN apt-get install openssh-server` : FROM이미지 생성후 ssh 설치
+   *  `CMD ["실행파일","매개변수1","..."]` : 컨테이너 시작후 실행 shell명령
+   *  `ENTRYPOINT` : 컨테이너 shell명령 실행
+   *  `COPY *.jpg /img/` : 모든 jpg파일 img디렉토리로 복사
+
+
    
 
