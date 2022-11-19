@@ -33,7 +33,7 @@
    - 다운로드    : docker pull 이미지명
    - 다운목록출력 : docker images
    - 이미지삭제  : docker rmi 이미지명
-   - 컨테이너생성 : docker creat --name 컨테이너명 이미지명
+   - 컨테이너생성 : docker create --name 컨테이너명 이미지명
    - 컨테이너실행 : docker start 컨테이너명
    - 컨테이너상태 : docker ps -a
    - 컨테이너다운생성실행 : docker run 이미지명
