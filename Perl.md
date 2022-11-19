@@ -1,3 +1,4 @@
+https://qntm.org/perl_kr
 ### 0. Hello World
 **[Helloworld.pl]**
 
@@ -36,6 +37,32 @@
     print $array[0]; # "A"
     print $array[1]; # "a"
     print $array[-1]; # "b"
+    print (scalar @array); #3
+    print $#array; #2
 
+### 2. 조건문  
+
+    if($strlen >= 15) {
+        print "'", $word, "' is a very long word";
+    } elsif(10 <= $strlen && $strlen < 15) {
+        print "'", $word, "' is a medium-length word";
+    } else {
+        print "'", $word, "' is a a short word";
+    }
+
+    ($lost == 1 ? "oo" : "ee")
+
+### 3.반복문   
+
+    my $i = 0;
+    while($i < scalar @array) {
+        print $i, ": ", $array[$i];
+        $i++;
+    }
+  
+
+    for(my $i = 0; $i < scalar @array; $i++) {
+        print $i, ": ", $array[$i];
+    }
 
 
