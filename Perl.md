@@ -66,3 +66,10 @@ https://qntm.org/perl_kr
     }
 
 
+### 9.참고사이트
+* 펄문법 전반 : https://qntm.org/perl_kr
+* 펄문법 개요 : https://blog.naver.com/powerhw/80126801267
+* 펄문법 개요 : https://happygrammer.github.io/guide/perl/
+* Moose클래스 : https://www.potatogim.net/wiki/Perl/Moose/클래스
+* 펄클래스 : https://devyongsik.tistory.com/523
+* 펄클래스 : https://kin3303.tistory.com/186
