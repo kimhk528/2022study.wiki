@@ -4,6 +4,6 @@
 * 시작과 마지막 노드에 직접 접근하기 위한 Head와 Tail을 가질 수 있다.
 
 ### 참고사이트
-http://wiki.hash.kr/index.php/연결리스트
-https://www.opentutorials.org/module/1335/8821
-https://namu.wiki/w/연결%20리스트
+* http://wiki.hash.kr/index.php/연결리스트
+* https://www.opentutorials.org/module/1335/8821
+* https://namu.wiki/w/연결%20리스트
