@@ -11,3 +11,14 @@
 * https://wikidocs.net/16107
 * https://kibua20.tistory.com/226
 * https://docs.python.org/3/library/unittest.html
+
+     
+      
+### Perl
+
+`use Test::More "no_plan";`    
+`use Horse;`    
+`my $trigger = Horse->named("Trigger");`   
+`isa_ok($trigger, "Horse");`   
+'=>ok 1 - The object isa Horse`
+https://docstore.mik.ua/orelly/perl4/porm/ch14_03.htm
