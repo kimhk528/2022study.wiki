@@ -18,6 +18,7 @@
 
      use Test::More "no_plan";
      use Horse;    
+    
      my $trigger = Horse->named("Trigger");   
      isa_ok($trigger, "Horse");   
     
