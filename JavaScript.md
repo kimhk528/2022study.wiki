@@ -1,12 +1,12 @@
-console.log("Hello World");
-**//배열**
-var arr=['a','b','c','d'];
-console.log(arr[1]);
-arr[2]=3;
-console.log(arr);
-console.log(arr.length);
-arr.push('E'); //값추가
-console.log(arr);
+console.log("Hello World");  
+**//배열**  
+var arr=['a','b','c','d'];  
+console.log(arr[1]);  
+arr[2]=3;  
+console.log(arr);  
+console.log(arr.length);  
+arr.push('E'); //값추가  
+console.log(arr);  
 
 **//반복문**
 var number=[1,33,569,12,2498];
