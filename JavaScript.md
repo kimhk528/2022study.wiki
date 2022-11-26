@@ -18,7 +18,7 @@ while(i<number.length){
     console.log(total);  
     i+=1;  
 }  
-console.log(`total,${total}`);  
+console.log(\`total,${total}\`);  
     
 **//함수**  
 function sum(first,second){  
