@@ -62,3 +62,42 @@
        });
 
 * https://minwook-shin.github.io/qunit/
+
+### TypeScript
+
+
+**jest**    
+
+      1. 디렉토리 생성
+      2. `npm init`
+      3. `npm install jest -D`
+      4. package.json 파일수정    
+         ㄴ "test":"jest"  
+      5. test파일작성       
+      test("linked list unit test",() => {
+          expect(l.select(5)).toBe('aaa');
+        });
+      6. 실행  
+        ㄴ `npm test`
+     
+  
+### Java
+
+
+**JUnit**          
+
+     import static org.junit.jupiter.api.Assertions.assertEquals;
+     import example.util.Calculator; 
+     import org.junit.jupiter.api.Test; 
+
+     class MyFirstJUnitJupiterTests {
+
+       private final Calculator calculator = new Calculator();
+  
+       @Test 
+       void addition() {
+         assertEquals(2, calculator.add(1, 1)); 
+       }
+     } 
+
+* https://donghyeon.dev/junit/2021/04/11/JUnit5-완벽-가이드/
