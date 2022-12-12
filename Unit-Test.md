@@ -25,3 +25,40 @@
     =>ok 1 - The object isa Horse
   
 * https://docstore.mik.ua/orelly/perl4/porm/ch14_03.htm
+
+      
+### JavaScript
+
+**Qunit**  
+<test.html>    
+    
+     <!DOCTYPE html>
+     <html>
+     <head>
+       <meta charset="utf-8">
+       <meta name="viewport" content="width=device-width">
+       <title>QUnit Example</title>
+       <link rel="stylesheet" href="https://code.jquery.com/qunit/qunit-2.6.0.css">
+     </head>
+     <body>
+       <div id="qunit"></div>
+       <div id="qunit-fixture"></div>
+       <script src="https://code.jquery.com/qunit/qunit-2.6.0.js"></script>
+       <script src="test.js"></script>
+     </body>
+     </html>
+
+<test.js>    
+    
+     const l=new LinkedList();
+     l.append("kim");
+     l.append("hyung");
+     l.append("keun");
+     l.append("!!!");
+     QUnit.test("linkedlist test", function (assert) {
+         assert.deepEqual(l.select(3), "keun", "pass");
+         assert.deepEqual(l.search("!!!"), 4, "pass");   
+         assert.ok(l.search("kim")==1, "pass");
+       });
+
+* https://minwook-shin.github.io/qunit/
